@@ -1,0 +1,11 @@
+.mounth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+
+    img {
+        width: 60px;   // ajuste o tamanho que quiser aqui
+        height: auto;  // mantém a proporção original
+    }
+}
