@@ -7,9 +7,9 @@ import { Component, input, OnInit } from '@angular/core';
 })
 export class MonsterComponent implements OnInit {
 
-   mounthImage = input<string>('images/mounth_smile.png');
-   noseImage = input<string>('images/nose_frog.png');
-   eyeImage = input<string>('images/eye_green.png');
+   mounthImage = input<string>('images/mounth_1.png');
+   noseImage = input<string>('images/nose_1.png');
+   eyeImage = input<string>('images/eye_1.png');
 
   constructor() { }
 
