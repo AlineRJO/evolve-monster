@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { MonsterComponent } from "./components/monster/monster.component";
+import { InventoryComponent } from './components/inventory/inventory.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, MonsterComponent],
+  imports: [RouterOutlet, InventoryComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
